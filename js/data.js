@@ -150,6 +150,8 @@ window.PORTFOLIO_DATA = {
     { id: "nextjs", name: "Next.js" },
     { id: "tailwind", name: "Tailwind" },
     { id: "nodejs", name: "Node.js" },
+    { id: "php", name: "PHP" },
+    { id: "laravel", name: "Laravel" },
     { id: "postgresql", name: "PostgreSQL" },
     { id: "supabase", name: "Supabase" },
     { id: "figma", name: "Figma" },

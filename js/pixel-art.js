@@ -156,6 +156,18 @@ window.PIXEL_ART = (function () {
           <text x="16" y="19" text-anchor="middle" font-family="monospace" font-weight="700" font-size="8" fill="#FFF">JS</text>
         </svg>
       `,
+      php: `
+        <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
+          <ellipse cx="16" cy="16" rx="14" ry="8.8" fill="#777BB4" stroke="#B0B3D6" stroke-width="1.3"/>
+          <text x="16" y="19.2" text-anchor="middle" font-family="sans-serif" font-weight="800" font-style="italic" font-size="9.5" fill="#FFFFFF">php</text>
+        </svg>
+      `,
+      laravel: `
+        <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
+          <path d="M4.5 9.2l5.2-3 5.2 3v9.6l4.8-2.8V11l5.2-3 4.6 2.7v6l-4.6 2.7v5.3l-9.9 5.7-5.3-3v-5.7l-5.2-3V9.2z" fill="none" stroke="#FF2D20" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M9.7 12.2l5.2-3M9.7 12.2v9.6M9.7 12.2l-5.2-3M19.7 16l5.2 3M24.9 19l4.6-2.7M24.9 19v5.3M14.9 21.8l4.8-2.8M19.7 19v5.4M19.7 24.4l-4.8 2.8" fill="none" stroke="#FF2D20" stroke-width="1.7" stroke-linejoin="round"/>
+        </svg>
+      `,
       postgresql: `
         <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
           <ellipse cx="16" cy="9" rx="10" ry="4.5" fill="#336791"/>
