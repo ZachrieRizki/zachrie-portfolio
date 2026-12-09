@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZACHRIE.DEV — Zachrie Rizki Chandra</title>
+  <meta name="description" content="Portofolio web Zachrie Rizki Chandra — Full-Stack & Freelance Web Developer di Bandung, Indonesia." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Fonts: Silkscreen (pixel modern), Space Grotesk (body modern), JetBrains Mono (stats/code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle interactive pixel starfield background -->
+  <canvas id="pixel-bg" aria-hidden="true"></canvas>
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="nav-brand">
+        <span class="brand-icon" aria-hidden="true"></span>
+        <span class="brand-text">ZACHRIE.DEV</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#proyek" class="nav-link">Proyek</a>
+        <a href="#skill" class="nav-link">Tech</a>
+        <a href="#pengalaman" class="nav-link">Quest Log</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="sfx-toggle" aria-label="Aktifkan suara 8-bit" title="Suara 8-bit (OFF)">
+          <span class="sfx-icon" aria-hidden="true"></span>
+          <span class="btn-mini-label" id="sfx-label">SFX</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Ganti tema terang atau gelap" title="Ganti tema">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-label="Buka menu" aria-expanded="false">
+          <span class="menu-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#proyek" class="mobile-nav-link">01. Proyek Pilihan</a>
+        <a href="#skill" class="mobile-nav-link">02. Tech Inventory</a>
+        <a href="#pengalaman" class="mobile-nav-link">03. Quest Log</a>
+        <a href="#kontak" class="mobile-nav-link">04. Mulai Kolaborasi</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero section" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status">TERSEDIA UNTUK FREELANCE &amp; KOLABORASI</span>
+          </div>
+
+          <p class="hero-greeting">HALO, SAYA <span id="hero-name">ZACHRIE RIZKI CHANDRA</span></p>
+
+          <h1 class="hero-title">
+            <span id="hero-headline-start">Membangun website modern dengan</span>
+            <span class="text-highlight" id="hero-headline-highlight">desain bersih &amp; performa tinggi.</span>
+          </h1>
+
+          <p class="hero-bio" id="hero-bio">
+            Halo! Saya Zachrie, developer dari Bandung yang berfokus merancang dan mengembangkan website bisnis, landing page, dan aplikasi web yang cepat, responsif, serta berkarakter.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#proyek" class="px-btn px-btn-primary">
+              <span>LIHAT PROYEK</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#kontak" class="px-btn px-btn-secondary" id="hero-contact-btn">
+              <span>HUBUNGI SAYA</span>
+            </a>
+          </div>
+
+          <div class="hero-stats" id="hero-stats" aria-label="Statistik singkat">
+            <!-- Diisi otomatis oleh app.js -->
+          </div>
+        </div>
+
+        <!-- Neo-Pixel Character Profile Window (dengan Foto Profil Zachrie) -->
+        <div class="hero-visual">
+          <div class="px-window character-card">
+            <div class="px-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-coral"></span>
+                <span class="dot dot-amber"></span>
+                <span class="dot dot-mint"></span>
+              </div>
+              <span class="window-title">PLAYER_CARD.EXE</span>
+              <span class="window-level" id="card-level-badge">LVL 25</span>
+            </div>
+
+            <div class="character-stage character-stage-photo">
+              <div class="profile-photo-wrap" id="pixel-avatar-container">
+                <!-- Foto profil di-render oleh app.js -->
+              </div>
+              <div class="photo-scanlines" aria-hidden="true"></div>
+              <div class="xp-floater-layer" id="xp-floater-layer" aria-hidden="true"></div>
+              <div class="stage-caption">
+                <span class="class-tag" id="card-class">FREELANCE DEV</span>
+                <span class="location-tag" id="card-location">Bandung, Indonesia</span>
+              </div>
+            </div>
+
+            <div class="character-meta">
+              <div class="xp-row">
+                <div class="xp-label-group">
+                  <span class="mono-label">XP PROGRESS</span>
+                  <span class="mono-value" id="xp-text">725 / 1000 XP</span>
+                </div>
+                <div class="xp-bar" role="progressbar" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="725" id="xp-bar-track">
+                  <div class="xp-fill" id="xp-fill" style="width: 72%"></div>
+                </div>
+              </div>
+
+              <div class="meta-grid">
+                <div class="meta-box">
+                  <span class="mono-label">STACK UTAMA</span>
+                  <span class="meta-value" id="card-stack">React · Next.js · Node</span>
+                </div>
+                <div class="meta-box">
+                  <span class="mono-label">STATUS</span>
+                  <span class="meta-value" id="card-mood">Ngopi &amp; Ngoding</span>
+                </div>
+              </div>
+
+              <button type="button" class="px-btn px-btn-amber kudos-btn" id="kudos-btn">
+                <span class="kudos-star" aria-hidden="true">★</span>
+                <span>BERI +25 XP KUDOS</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section class="section" id="proyek">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">// 01. PORTFOLIO</span>
+            <h2 class="section-title">Proyek Pilihan</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter kategori proyek" id="project-filters">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">SEMUA</button>
+            <button type="button" class="filter-btn" data-filter="cafe" role="tab" aria-selected="false">CAFE</button>
+            <button type="button" class="filter-btn" data-filter="klinik" role="tab" aria-selected="false">KLINIK</button>
+            <button type="button" class="filter-btn" data-filter="rental" role="tab" aria-selected="false">RENTAL</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Diisi otomatis oleh app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECH INVENTORY SECTION (1 CARD LOGO-LOGO) ================= -->
+    <section class="section section-alt" id="skill">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">// 02. TECH INVENTORY</span>
+            <h2 class="section-title">Teknologi &amp; Tools</h2>
+          </div>
+          <p class="section-subtitle">
+            Kumpulan teknologi yang saya gunakan untuk membangun website modern, cepat, dan mudah dikembangkan.
+          </p>
+        </div>
+
+        <div class="px-window tech-inventory-window">
+          <div class="px-window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot dot-coral"></span>
+              <span class="dot dot-amber"></span>
+              <span class="dot dot-mint"></span>
+            </div>
+            <span class="window-title">TECH_INVENTORY.PACK</span>
+            <span class="window-badge" id="tech-count-badge">14 ITEMS</span>
+          </div>
+
+          <div class="tech-logo-grid" id="tech-logo-grid">
+            <!-- Logo-logo teknologi diisi otomatis oleh app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE / QUEST LOG SECTION ================= -->
+    <section class="section" id="pengalaman">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">// 03. QUEST LOG</span>
+            <h2 class="section-title">Perjalanan &amp; Pengalaman</h2>
+          </div>
+          <p class="section-subtitle">
+            Ringkasan aktivitas dan perjalanan pengembangan web sejak 2025 hingga saat ini.
+          </p>
+        </div>
+
+        <div class="quest-timeline" id="quest-timeline">
+          <!-- Diisi otomatis oleh app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section section-alt" id="kontak">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-tag">// 04. START A QUEST</span>
+            <h2 class="section-title">Ayo Bangun Sesuatu yang Keren!</h2>
+            <p class="contact-desc">
+              Butuh website untuk cafe, klinik, rental, atau bisnis kamu? Kirim pesan lewat formulir di samping atau hubungi langsung melalui email, Instagram, dan WhatsApp.
+            </p>
+
+            <div class="email-card">
+              <div>
+                <span class="mono-label">EMAIL LANGSUNG</span>
+                <p class="email-address" id="contact-email">zachrierizki9@gmail.com</p>
+              </div>
+              <button type="button" class="px-btn px-btn-secondary px-btn-sm" id="copy-email-btn">
+                SALIN
+              </button>
+            </div>
+
+            <div class="social-grid" id="social-grid">
+              <!-- Diisi otomatis oleh app.js -->
+            </div>
+          </div>
+
+          <div class="px-window contact-window">
+            <div class="px-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-coral"></span>
+                <span class="dot dot-amber"></span>
+                <span class="dot dot-mint"></span>
+              </div>
+              <span class="window-title">SEND_MESSAGE.SH</span>
+              <span class="window-badge">READY</span>
+            </div>
+
+            <!-- Siap pakai Netlify Forms secara otomatis saat di-deploy ke Netlify -->
+            <form
+              class="contact-form"
+              id="contact-form"
+              name="contact"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+            >
+              <input type="hidden" name="form-name" value="contact" />
+              <p class="sr-only">
+                <label>Jangan diisi jika kamu manusia: <input name="bot-field" /></label>
+              </p>
+
+              <div class="form-group">
+                <label for="sender-name" class="form-label">NAMA KAMU</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  class="px-input"
+                  placeholder="cth. Budi Santoso"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email" class="form-label">EMAIL</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  class="px-input"
+                  placeholder="budi@email.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message" class="form-label">PESAN / DETAIL PROYEK</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  class="px-input px-textarea"
+                  placeholder="Ceritakan singkat tentang proyek atau kebutuhan kamu..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="px-btn px-btn-primary submit-btn" id="submit-btn">
+                <span>KIRIM PESAN</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand" id="footer-brand">ZACHRIE.DEV</span>
+        <span class="footer-copy">© <span id="current-year">2026</span> <span id="footer-owner">Zachrie Rizki Chandra</span></span>
+      </div>
+
+      <div class="footer-right">
+        <a href="#top" class="px-btn px-btn-secondary px-btn-sm" aria-label="Kembali ke atas">↑ ATAS</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT DETAIL MODAL ================= -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="px-window modal-window">
+      <div class="px-window-bar">
+        <div class="window-dots" aria-hidden="true">
+          <span class="dot dot-coral"></span>
+          <span class="dot dot-amber"></span>
+          <span class="dot dot-mint"></span>
+        </div>
+        <span class="window-title" id="modal-window-title">PROJECT_VIEW.EXE</span>
+        <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Tutup jendela">✕</button>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Diisi dinamis saat kartu proyek diklik -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js" defer></script>
+  <script src="js/pixel-art.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
