@@ -24,7 +24,7 @@ window.PORTFOLIO_DATA = {
     mood: "Ngopi & Ngoding",
     stats: [
       { value: "2025", label: "Aktif Sejak" },
-      { value: "5+", label: "Proyek Pilihan" },
+      { value: "4+", label: "Live Demo Web" },
       { value: "99%", label: "Performa Web" }
     ]
   },
@@ -51,98 +51,80 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  // 3. Daftar Proyek Pilihan (Cafe, Klinik, Rental di Indonesia — tanpa tombol Code)
-  // category: "cafe" | "klinik" | "rental"
+  // 3. Daftar Proyek Pilihan (Live Demo Buatan Zachrie di Netlify — tanpa tombol Code)
+  // category: "cafe" | "klinik" | "rental" | "web-app"
   projects: [
     {
-      id: "fugol-coffee",
-      title: "Fugol Coffee Roasters",
+      id: "senja-coffee-bandung",
+      title: "Senja Coffee & Roastery",
       category: "cafe",
       categoryLabel: "CAFE",
       year: "2025",
-      image: "assets/projects/fugol-coffee.png",
-      shortDesc: "Website e-commerce dan katalog specialty coffee roastery lokal asal Bandung dengan tampilan katalog produk yang berani.",
-      fullDesc: "Website showcase & katalog belanja untuk kedai dan roastery kopi lokal asal Bandung. Menampilkan kategori Filter Roast, Espresso Roast, menu dine-in, serta integrasi pemesanan langsung melalui WhatsApp.",
+      image: "assets/projects/senja-coffee.png",
+      shortDesc: "Website cafe & specialty coffee roastery di Bandung dengan filter menu, keranjang pesanan otomatis ke WhatsApp, dan reservasi meja.",
+      fullDesc: "Dirancang khusus untuk kedai kopi dan roastery modern di Bandung. Pengunjung bisa memfilter menu kopi & pastry, menambahkan pesanan ke slide-over cart, checkout langsung ke WhatsApp admin, serta memesan meja secara online.",
       highlights: [
-        "Katalog produk biji kopi single origin & filter roast yang mudah dijelajahi",
-        "Navigasi ringan dengan dukungan pilihan bahasa dan pencarian produk",
-        "Akses cepat konsultasi & pemesanan melalui tombol WhatsApp"
+        "Filter kategori menu interaktif & pencarian rasa real-time",
+        "Keranjang belanja (cart drawer) dengan format pesan WhatsApp otomatis",
+        "Formulir reservasi meja responsif untuk HP maupun desktop"
       ],
-      tech: ["Web Design", "E-Commerce", "Responsive UI"],
-      liveUrl: "https://fugolcoffeeroasters.com/",
+      tech: ["React", "TypeScript", "Tailwind CSS"],
+      liveUrl: "https://senja-coffee-zachrie.netlify.app",
       accent: "#ffb84d"
     },
     {
-      id: "flo-coffee",
-      title: "Flo. Coffee Roastery",
-      category: "cafe",
-      categoryLabel: "CAFE",
-      year: "2025",
-      image: "assets/projects/flo-coffee.png",
-      shortDesc: "Website kedai kopi & roastery bergaya editorial minimalis dengan tipografi bersih dan alur belanja biji kopi yang intuitif.",
-      fullDesc: "Website resmi kedai kopi dan roastery lokal di Pakualaman, Yogyakarta. Mengusung desain editorial minimalis yang fokus pada storytelling biji kopi, panduan seduh, wholesale, dan layanan delivery.",
-      highlights: [
-        "Desain minimalis modern dengan hierarki tipografi yang nyaman dibaca",
-        "Pemilihan produk berdasarkan metode seduh (espresso, filter, harian)",
-        "Tampilan ringan dan rapi di layar desktop maupun smartphone"
-      ],
-      tech: ["Landing Page", "UI/UX", "Storefront"],
-      liveUrl: "https://flocoffee.id/",
-      accent: "#34f5c5"
-    },
-    {
-      id: "icare-dental",
-      title: "i-CARE Dental Aesthetic",
+      id: "aura-dental-bandung",
+      title: "Aura Dental Studio",
       category: "klinik",
       categoryLabel: "KLINIK",
       year: "2025",
-      image: "assets/projects/icare-dental.png",
-      shortDesc: "Website klinik gigi estetika di Bandung dengan nuansa elegan, informasi dokter, daftar perawatan, dan reservasi cepat.",
-      fullDesc: "Website profil dan layanan untuk klinik perawatan gigi estetika di Bandung. Memadukan tata letak editorial elegan, ulasan pasien, galeri hasil perawatan, dan alur kontak konsultasi yang praktis.",
+      image: "assets/projects/aura-dental.png",
+      shortDesc: "Website klinik gigi & estetika bernuansa tenang dengan kalkulator estimasi biaya perawatan interaktif, jadwal dokter, dan booking kunjungan.",
+      fullDesc: "Website profil klinik gigi di Bandung dengan gaya editorial elegan. Dilengkapi fitur unggulan kalkulator simulasi biaya & estimasi durasi perawatan agar calon pasien tahu gambaran biaya sebelum datang.",
       highlights: [
-        "Presentasi layanan veneer, clear aligner, dan profil dokter yang jelas",
-        "Menampilkan testimoni pasien & galeri klinik untuk membangun kepercayaan",
-        "Dukungan multibahasa dan tombol reservasi yang selalu mudah diakses"
+        "Kalkulator estimasi biaya & durasi perawatan secara real-time",
+        "Profil tim dokter lengkap dengan jadwal praktik tiap hari",
+        "Formulir reservasi jadwal kunjungan yang ringan dan cepat"
       ],
-      tech: ["Company Profile", "Booking CTA", "UI/UX"],
-      liveUrl: "https://icaredental.co.id/en",
-      accent: "#ff5e7e"
-    },
-    {
-      id: "molars-dental",
-      title: "Molars Dental Aesthetics",
-      category: "klinik",
-      categoryLabel: "KLINIK",
-      year: "2025",
-      image: "assets/projects/molars-dental.png",
-      shortDesc: "Website klinik gigi keluarga & estetika asal Bandung yang ramah pengunjung dengan tombol konsultasi gratis langsung.",
-      fullDesc: "Portal informasi layanan kesehatan gigi di Bandung yang dirancang dengan warna segar dan menenangkan agar calon pasien nyaman melihat daftar perawatan, promo, profil dokter, serta langsung berkonsultasi.",
-      highlights: [
-        "Hero section ramah dengan ajakan konsultasi gratis yang langsung menonjol",
-        "Informasi layanan perawatan, artikel kesehatan gigi, dan jadwal dokter",
-        "Terhubung langsung ke WhatsApp admin klinik untuk pendaftaran cepat"
-      ],
-      tech: ["Healthcare Web", "Responsive UI", "SEO"],
-      liveUrl: "https://molars.id/",
+      tech: ["HTML5", "CSS3", "JavaScript"],
+      liveUrl: "https://aura-dental-zachrie.netlify.app",
       accent: "#5ce1e6"
     },
     {
-      id: "view-sewa",
-      title: "View Sewa Kamera & Gear",
+      id: "karya-rent-bandung",
+      title: "KaryaRent Bandung",
       category: "rental",
       categoryLabel: "RENTAL",
-      year: "2026",
-      image: "assets/projects/view-sewa.png",
-      shortDesc: "Website katalog rental kamera, lensa, dan perlengkapan foto/video dengan tampilan modern dan pencarian unit yang ringkas.",
-      fullDesc: "Platform katalog online untuk layanan penyewaan kamera mirrorless, lensa, dan aksesoris kreatif di beberapa kota Indonesia termasuk Bandung. Memudahkan penyewa mengecek katalog unit dan menghubungi admin.",
+      year: "2025",
+      image: "assets/projects/karya-rent.png",
+      shortDesc: "Web katalog rental mobil, motor & Hiace di Bandung dengan kalkulator harga live (durasi 1–14 hari & opsi lepas kunci / driver).",
+      fullDesc: "Aplikasi web rental kendaraan Bandung yang memudahkan pelanggan membandingkan unit, mengatur durasi sewa lewat slider interaktif, memilih lepas kunci atau driver, lalu langsung booking ke WhatsApp.",
       highlights: [
-        "Tampilan split-hero modern yang langsung menonjolkan katalog gear",
-        "Struktur navigasi ringkas: Home, Catalog, Contact, dan lokasi cabang",
-        "Alur konsultasi rekomendasi unit yang cepat untuk pemula maupun pro"
+        "Kalkulator harga otomatis per unit untuk durasi 1–14 hari",
+        "Filter cepat berdasarkan jenis kendaraan: Mobil, Motor, dan Hiace",
+        "Tombol Booking WA otomatis membawa detail unit, durasi & estimasi harga"
       ],
-      tech: ["Web Catalog", "Modern UI", "Fast Load"],
-      liveUrl: "https://viewsewa.id/",
+      tech: ["React", "JavaScript", "Tailwind CSS"],
+      liveUrl: "https://karya-rent-zachrie.netlify.app",
       accent: "#34f5c5"
+    },
+    {
+      id: "kasirku-pos",
+      title: "KasirKu Mini POS",
+      category: "web-app",
+      categoryLabel: "WEB APP",
+      year: "2026",
+      image: "assets/projects/kasirku-pos.png",
+      shortDesc: "Aplikasi kasir (Point of Sale) modern untuk cafe & UMKM dengan hitung kembalian otomatis, toggle PPN 11%, dan cetak struk digital.",
+      fullDesc: "Sistem kasir web ringan untuk operasional harian UMKM. Mendukung pembayaran Tunai/QRIS/Transfer, pencatatan omzet sesi harian, cetak struk termal dari browser, serta skema database PostgreSQL/Supabase.",
+      highlights: [
+        "Manajemen pesanan aktif real-time dengan pencarian SKU & kategori",
+        "Perhitungan PPN 11% opsional & kembalian tunai otomatis",
+        "Preview & cetak struk pembayaran langsung dari browser"
+      ],
+      tech: ["React", "TypeScript", "Tailwind", "Supabase"],
+      liveUrl: "https://kasirku-pos-zachrie.netlify.app",
+      accent: "#ff5e7e"
     }
   ],
 
