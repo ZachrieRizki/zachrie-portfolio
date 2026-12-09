@@ -218,6 +218,19 @@ window.PIXEL_ART = (function () {
   }
 
   function socialIcon(type) {
+    if (type === "github") {
+      return `
+        <svg viewBox="0 0 16 16" width="22" height="22" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="4" y="2" width="8" height="2" fill="currentColor"/>
+          <rect x="3" y="4" width="10" height="6" fill="currentColor"/>
+          <rect x="5" y="6" width="2" height="2" fill="var(--bg)"/>
+          <rect x="9" y="6" width="2" height="2" fill="var(--bg)"/>
+          <rect x="4" y="10" width="8" height="2" fill="currentColor"/>
+          <rect x="5" y="12" width="2" height="2" fill="currentColor"/>
+          <rect x="9" y="12" width="2" height="2" fill="currentColor"/>
+        </svg>
+      `;
+    }
     if (type === "instagram") {
       return `
         <svg viewBox="0 0 16 16" width="22" height="22" shape-rendering="crispEdges" aria-hidden="true">

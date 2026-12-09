@@ -29,7 +29,7 @@ window.PORTFOLIO_DATA = {
     ]
   },
 
-  // 2. Kontak & Sosial Media (Instagram & WhatsApp)
+  // 2. Kontak & Sosial Media (Instagram, WhatsApp & GitHub)
   socials: [
     {
       name: "Instagram",
@@ -42,6 +42,12 @@ window.PORTFOLIO_DATA = {
       handle: "0895422684435",
       url: "https://wa.me/62895422684435",
       icon: "whatsapp"
+    },
+    {
+      name: "GitHub",
+      handle: "github.com/ZachrieRizki",
+      url: "https://github.com/ZachrieRizki",
+      icon: "github"
     }
   ],
 
